@@ -31,8 +31,7 @@
 .c-top-tel a:hover{color:var(--red)}
 .c-trace{display:block;width:100%;height:56px}
 .c-trace-base{fill:none;stroke:var(--rule);stroke-width:1;vector-effect:non-scaling-stroke}
-.c-trace-live{fill:none;stroke:var(--red);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-dasharray:240 2000;stroke-dashoffset:240;animation:c-sweep 2.4s ease-out .2s forwards}
-@keyframes c-sweep{to{stroke-dashoffset:-1760}}
+.c-trace-live{fill:none;stroke:var(--red);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-dasharray:300 2000;stroke-dashoffset:-520}
 
 /* cover */
 .c-cover{background:var(--paper)}
@@ -113,5 +112,5 @@
   .c-years li{grid-template-columns:96px 1fr}
 }
 @media (prefers-reduced-motion:reduce){
-  .c-trace-live{animation:none;stroke-dashoffset:0;stroke-dasharray:none}
+  .c-trace-live{stroke-dashoffset:-520}
 }
