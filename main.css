@@ -10,3 +10,5 @@
 .c-num{font-family:var(--f-t)!important}
 .c-year{font-family:var(--f-t)!important}
 .c-map{font-family:var(--f-t)!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+dt, th, footer p{letter-spacing:normal!important}
