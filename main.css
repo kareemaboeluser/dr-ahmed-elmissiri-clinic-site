@@ -4,3 +4,9 @@
 .c-lab{letter-spacing:normal!important}
 .c-year{letter-spacing:normal!important}
 .c-map{letter-spacing:normal!important}
+
+/* qa-mono */
+.c-lab{font-family:var(--f-t)!important}
+.c-num{font-family:var(--f-t)!important}
+.c-year{font-family:var(--f-t)!important}
+.c-map{font-family:var(--f-t)!important}
